@@ -3,7 +3,7 @@ import HomeMotion from "../home-motion";
 import { ArrowIcon, PageHeading, PinIcon, PhoneIcon } from "../site-components";
 
 export const metadata = {
-  title: "About Janta Plaster & Hardware | 28+ Years Serving Jalgaon Since 1996",
+  title: "About Janta Plaster | Jalgaon Experts Since 1996",
   description:
     "Learn about the history, values, and reputation of Janta Plaster & Hardware, located in Mehrun, Jalgaon. Trusted dealer of POP, Gypsum false ceilings, and building supplies.",
 };
@@ -17,7 +17,7 @@ export default function AboutPage() {
             eyebrow="ABOUT JANTA PLASTER &amp; HARDWARE"
             title="Local Know-How &amp; Tested Materials."
             highlight="Serving Jalgaon Since 1996."
-            description="For over 28 years, Janta Plaster &amp; Hardware has supplied contractors, interior decorators, and homeowners across Jalgaon with genuine plaster, false ceiling frameworks, and finishing supplies."
+            description="Since 1996, Janta Plaster &amp; Hardware has supplied homeowners and builders across Jalgaon with genuine plaster, false ceiling frameworks, and finishing materials."
           />
         </section>
 
@@ -59,7 +59,7 @@ export default function AboutPage() {
               <div className="stats-box-item">
                 <span className="sbi-num">1996</span>
                 <strong>Established in Jalgaon</strong>
-                <p>28+ continuous years serving local families and builders from Mehrun.</p>
+                <p>Proudly serving local families and builders from Mehrun since 1996.</p>
               </div>
 
               <div className="stats-box-item">

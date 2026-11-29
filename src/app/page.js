@@ -87,27 +87,27 @@ export default function Home() {
               </div>
 
               <h1 className="hero-headline">
-                Crafting Ceilings of <span>Distinction &amp; Scale.</span>
+                False Ceilings in Jalgaon, <span>Made Beautiful.</span>
               </h1>
 
               <p className="hero-summary">
-                Jalgaon’s authorized dealer and contractor for <strong>Saint-Gobain Gyproc</strong>, <strong>Sakarni POP</strong>, <strong>Heavy GI Channels</strong> &amp; <strong>Luxury UV Marble Panels</strong>.
+                Make your space feel like home. Find genuine <strong>Saint-Gobain Gyproc</strong>, <strong>Sakarni POP</strong> and ceiling materials, with experienced local installers—all in one place.
               </p>
 
               <div className="hero-actions">
-                <a className="button button-gold" href="#calculator">
-                  <span>Calculate Ceiling Cost</span>
+                <a
+                  className="button button-gold"
+                  href={`https://wa.me/918624093996?text=${encodeURIComponent("Hello Janta Plaster, I would like a free false ceiling estimate for my home in Jalgaon.")}`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span>Get a Free Quote</span>
                   <ArrowIcon />
                 </a>
 
-                <Link className="button button-outline" href="/materials">
-                  <span>Explore Materials</span>
+                <a className="button button-outline" href="#designs">
+                  <span>See Ceiling Designs</span>
                   <ArrowIcon />
-                </Link>
-
-                <a className="button button-outline" href="tel:+918624093996">
-                  <PhoneIcon />
-                  <span>Call Store</span>
                 </a>
               </div>
 
@@ -149,8 +149,8 @@ export default function Home() {
               {/* Minimal Trust Strip */}
               <div className="hero-stats-row">
                 <div className="stat-pill">
-                  <strong>28+</strong>
-                  <span>Years in Jalgaon</span>
+                  <strong>Since ’96</strong>
+                  <span>Proudly serving Jalgaon</span>
                 </div>
                 <div className="stat-sep" />
                 <div className="stat-pill">
@@ -258,7 +258,7 @@ export default function Home() {
               Why Jalgaon Builders &amp; <span>Homeowners Choose JP</span>
             </h2>
             <p className="section-desc">
-              Over 28 years of dependable wholesale supply and flawless on-site contractor craftsmanship in Mehrun, Jalgaon.
+              Dependable material supply and skilled on-site craftsmanship, proudly serving homeowners and builders in Mehrun and across Jalgaon since 1996.
             </p>
           </div>
 

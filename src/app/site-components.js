@@ -105,7 +105,7 @@ export function SiteFooter() {
             Jalgaon’s trusted dealer and contractor for Saint-Gobain Gyproc, Sakarni POP, Heavy GI Framing &amp; Luxury PVC Marble Sheets since 1996.
           </p>
           <div className="footer-badge">
-            <span className="dot-live" /> Serving Jalgaon For Over 28 Years
+            <span className="dot-live" /> Serving Jalgaon Since 1996
           </div>
         </div>
 

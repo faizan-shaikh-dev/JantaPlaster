@@ -6,11 +6,11 @@ import StructuredData from "./structured-data";
 export const metadata = {
   metadataBase: new URL("https://jantaplaster.com"),
   title: {
-    default: "Janta Plaster & Hardware | False Ceiling & POP Contractor in Jalgaon",
-    template: "%s | Janta Plaster & Hardware Jalgaon",
+    default: "False Ceiling in Jalgaon | Janta Plaster & Hardware",
+    template: "%s | Janta Plaster Jalgaon",
   },
   description:
-    "Jalgaon’s authorized dealer and turnkey contractor for Saint-Gobain Gyproc false ceilings, Sakarni POP, heavy GI channels & luxury UV marble panels since 1996. Wholesale depot in Mehrun, Jalgaon. Call +91 86240 93996.",
+    "Planning a false ceiling in Jalgaon? Shop genuine Gyproc boards, Sakarni POP and ceiling materials, or book experienced local installers. Visit our Mehrun store or get a free quote.",
   keywords: [
     "False ceiling Jalgaon",
     "False ceiling contractor Jalgaon",
@@ -45,9 +45,9 @@ export const metadata = {
     locale: "en_IN",
     url: "https://jantaplaster.com",
     siteName: "Janta Plaster & Hardware | Jalgaon",
-    title: "Janta Plaster & Hardware | False Ceiling & POP Contractor in Jalgaon",
+    title: "False Ceiling in Jalgaon | Janta Plaster & Hardware",
     description:
-      "Authorized Saint-Gobain Gyproc dealer & contractor. 28+ years serving Jalgaon with genuine false ceiling materials, Sakarni POP, and UV marble panels.",
+      "Beautiful false ceilings, genuine Gyproc boards and Sakarni POP, with experienced local installers. Visit Janta Plaster in Mehrun, Jalgaon, or get a free quote.",
     images: [
       {
         url: "/images/hero-ceiling.jpg",
