@@ -3,9 +3,18 @@ import { ArrowIcon, PageHeading, PinIcon, PhoneIcon } from "../site-components";
 import ContactForm from "./contact-form";
 
 export const metadata = {
-  title: "Store Location & Contact | Janta Plaster & Hardware Jalgaon",
+  title: "Store Location in Mehrun & Contact Details | Jalgaon",
   description:
     "Visit Janta Plaster & Hardware near Reliance Petrol Pump in Millat Nagar, Mehrun, Jalgaon. Call +91 86240 93996 or message on WhatsApp for pricing, quotes, and directions.",
+  alternates: {
+    canonical: "https://jantaplaster.com/contact",
+  },
+  openGraph: {
+    title: "Store Location & Contact | Janta Plaster & Hardware Jalgaon",
+    description:
+      "Visit our Mehrun depot or call +91 86240 93996 for false ceiling materials, wholesale rates, and contractor inquiries in Jalgaon.",
+    url: "https://jantaplaster.com/contact",
+  },
 };
 
 const storeFaqs = [

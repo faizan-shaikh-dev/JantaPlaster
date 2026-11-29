@@ -5,9 +5,19 @@ import { ArrowIcon, PhoneIcon } from "../site-components";
 import ServicesCarousel from "./services-carousel";
 
 export const metadata = {
-  title: "Contractor Services | Janta Plaster & Hardware Jalgaon",
+  title: "Turnkey False Ceiling Contractors & Karigars in Jalgaon",
   description:
-    "Expert false ceiling installation (Gyproc & POP), cove lighting execution, PVC wall panel cladding, and smooth wall punning in Jalgaon.",
+    "Expert false ceiling contractors in Jalgaon. Gyproc gypsum ceilings, cove lighting execution, handcrafted POP mouldings, and UV marble wall paneling. Laser-level precision.",
+  alternates: {
+    canonical: "https://jantaplaster.com/services",
+  },
+  openGraph: {
+    title: "Turnkey False Ceiling Installation in Jalgaon | Janta Plaster",
+    description:
+      "Skilled false ceiling karigars in Jalgaon. 360° laser calibrated framing, genuine materials, and prompt site completion.",
+    url: "https://jantaplaster.com/services",
+    images: [{ url: "/images/service-gypsum.jpg", width: 1200, height: 630, alt: "False Ceiling Installation Jalgaon" }],
+  },
 };
 
 const serviceCards = [

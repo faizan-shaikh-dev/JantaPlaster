@@ -4,9 +4,19 @@ import HomeMotion from "../home-motion";
 import { ArrowIcon, PageHeading } from "../site-components";
 
 export const metadata = {
-  title: "Building & Ceiling Materials Catalog | Janta Plaster & Hardware Jalgaon",
+  title: "Building & False Ceiling Materials Wholesale & Retail | Jalgaon",
   description:
-    "Direct wholesale & retail supplier for Saint-Gobain Gyproc Gypsum Boards, Sakarni POP, Heavy GI Channels, PVC Marble Sheets & Louvers in Mehrun, Jalgaon.",
+    "Authorized dealer for Saint-Gobain Gyproc Gypsum Boards, Sakarni POP, Heavy 0.5mm GI Channels, UV Marble Sheets & Louvers in Mehrun, Jalgaon. Wholesale depot prices.",
+  alternates: {
+    canonical: "https://jantaplaster.com/materials",
+  },
+  openGraph: {
+    title: "Gypsum Boards, POP & Ceiling Materials in Jalgaon | Janta Plaster",
+    description:
+      "Original factory-sealed Saint-Gobain Gyproc, Sakarni Plaster of Paris, and Heavy GI framing channels in Jalgaon.",
+    url: "https://jantaplaster.com/materials",
+    images: [{ url: "/images/mat-gypsum-board.jpg", width: 1200, height: 630, alt: "Building Materials Depot Jalgaon" }],
+  },
 };
 
 const catalog = [
